@@ -138,7 +138,7 @@ public final class RestClient {
         } catch (JsonProcessingException exception) {
             throw new RestException("Unable to encode request", exception);
         }
-        HttpRequest request = HttpRequest.newBuilder(endpoint.resolve(path))
+        HttpRequest request = HttpRequest.newBuilder(URI.create(endpoint.toString() + path.substring(1)))
                 .timeout(timeout)
                 .header("Accept", "application/json")
                 .header("Content-Type", "application/json; charset=utf-8")

@@ -85,6 +85,14 @@ class RestClientTest {
     }
 
     @Test
+    void treeV1QueryUsesItsRowLimitField() {
+        response.set("{\"code\":200,\"columnNames\":[\"Database\"],\"values\":[[\"root.plant\"]]}");
+        client(Model.TREE, 1, null).listDatabases();
+        assertEquals("/rest/v1/query", requestPath.get());
+        assertEquals(100, payload.get().path("rowLimit").asInt());
+    }
+
+    @Test
     void tablePaginationAppendsValidatedBounds() {
         response.set("""
                 {"code":200,"column_names":["time","temperature"],"data_types":["TIMESTAMP","FLOAT"],"values":[]}
