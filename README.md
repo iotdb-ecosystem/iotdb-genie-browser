@@ -1,3 +1,5 @@
+> **Archived.** Consolidated into [`iotdb-data-browser`](https://github.com/iotdb-ecosystem/iotdb-data-browser) and [`iotdb-rest-dashboard`](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard).
+
 # IoTDB Genie Browser Client
 
 A small Java client layer for browser and workbench applications that need to connect to Apache IoTDB through REST.

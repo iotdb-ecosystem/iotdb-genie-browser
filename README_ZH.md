@@ -1,3 +1,5 @@
+> **已归档。** 功能已合并到 [`iotdb-data-browser`](https://github.com/iotdb-ecosystem/iotdb-data-browser) 与 [`iotdb-rest-dashboard`](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard)。
+
 # IoTDB Genie 浏览器客户端
 
 面向数据浏览器和工作台的轻量 Java REST 客户端。
