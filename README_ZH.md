@@ -39,7 +39,3 @@ QueryResult page = client.queryPage("SELECT * FROM readings", 100, 0);
 ```
 
 树模型支持 REST v1/v2；表模型使用 Table REST v1，查询时需提供数据库名。本仓库提供客户端库，不包含图形界面。
-
-## 上游来源
-
-本项目是 [`peterchenhdu/td-genie`](https://github.com/peterchenhdu/td-genie) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的GUI集成。上游采用 Apache-2.0 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。

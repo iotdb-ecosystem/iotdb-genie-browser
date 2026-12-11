@@ -39,7 +39,3 @@ QueryResult page = client.queryPage("SELECT * FROM readings", 100, 0);
 ```
 
 The Tree model accepts API version `1` or `2`; the Table model uses API version `1` and requires a database for reads. This project supplies a client library, not a graphical application.
-
-## Provenance
-
-This project is the Apache IoTDB counterpart of [`peterchenhdu/td-genie`](https://github.com/peterchenhdu/td-genie), a TDengine GUI tool integration. Upstream is licensed under Apache-2.0; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).
